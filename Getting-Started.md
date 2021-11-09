@@ -11,7 +11,7 @@ winget install BanDev.Lux
 ```
 _pending approval, see [here](https://github.com/microsoft/winget-pkgs/pull/34293)_
 
-> If you chose to self compile, you need to ensure you add the program's `main.exe` path to your `Path` environment variables in order for Lux to be detected as a command in PowerShell & CMD.
+> If you chose to self compile, you need to ensure you add the program's `lux.exe` path to your `Path` environment variables in order for Lux to be detected as a command in PowerShell & CMD.
 
 If using a terminal, restart it to update environment variables and then run the following to begin setting up your instance of Lux.
 
