@@ -9,7 +9,7 @@ You can attain the latest copy of the Lux installer from our [releases](https://
 ```
 winget install BanDev.Lux
 ```
-_pending approval, see [here](https://github.com/microsoft/winget-pkgs/pull/34293)_
+
 
 > If you chose to self compile, you need to ensure you add the program's `lux.exe` path to your `Path` environment variables in order for Lux to be detected as a command in PowerShell & CMD.
 
